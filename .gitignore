@@ -1,0 +1,8 @@
+# rushd
+datadir.txt
+# Python byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+# Mac
+.DS_Store
