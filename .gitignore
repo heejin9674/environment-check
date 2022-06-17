@@ -1,5 +1,7 @@
 # rushd
 datadir.txt
+# virtual environment
+env
 # Python byte-compiled files
 __pycache__/
 *.py[cod]
