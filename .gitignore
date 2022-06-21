@@ -6,3 +6,6 @@ __pycache__/
 *$py.class
 # Mac
 .DS_Store
+
+#vitrual environment
+env/
