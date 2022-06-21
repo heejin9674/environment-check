@@ -1,4 +1,5 @@
 # rushd
+env
 datadir.txt
 # Python byte-compiled files
 __pycache__/
