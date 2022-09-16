@@ -4,5 +4,8 @@ datadir.txt
 __pycache__/
 *.py[cod]
 *$py.class
+
 # Mac
 .DS_Store
+# env folder
+C:\Users\dploe\Desktop\Repo\environment-check\env/
