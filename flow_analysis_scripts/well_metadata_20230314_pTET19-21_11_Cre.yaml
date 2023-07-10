@@ -1,0 +1,14 @@
+metadata:
+    rept:
+        - pTET19: A1-B4
+        - pTET20: C1-D4
+        - pTET21: E1-F4
+        - loxPrept: G1-H3
+        - unstained: H4-H6
+    ZF:
+        - ZF43: A1-F4, G1-H3
+        - unstained: H4-H6
+    Cre:
+        - Cre: B1-B4, D1-D4, F1-F4, H1-H3
+        - noCre: A1-A4, C1-C4, E1-E4, G1-G3
+        - unstained: H4-H6

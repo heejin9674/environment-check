@@ -1,0 +1,8 @@
+metadata:
+    GFP:
+        - GFP: A4-B6
+        - unstained: H4-H6
+    Cre:
+        - Cre: B4-B6
+        - noCre: A4-A6
+        - unstained: H4-H6

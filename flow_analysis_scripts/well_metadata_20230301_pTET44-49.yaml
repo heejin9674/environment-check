@@ -1,0 +1,11 @@
+metadata:
+    rept:
+        - pTET44(Tandem6x): A10-A12
+        - pTET45(Convergent6x): B10-B12
+        - pTET46(Divergent6x): C10-C12
+        - pTET47(Tandem12x): D10-D12
+        - pTET48(Convergent12x): E10-E12
+        - pTET49(Divergent12x): F10-F12
+        - pTET38+42(6x+ZF): G10-G12
+        - pTET40+42(12x+ZF): H10-H12
+        - none: A1-H9

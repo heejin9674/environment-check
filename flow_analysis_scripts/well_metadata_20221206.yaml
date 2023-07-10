@@ -1,0 +1,12 @@
+metadata:
+    rept:
+        - pTET19: A1-A12
+        - loxP_Cre_rept: B1-B9
+        - no-rept: B10-B12, C1-C12, D1-H12
+    recombinase:
+        - no-Cre: A1-A6, B1-B3, B10-B12, C1-H12
+        - Cre: A7-A9, B4-B6
+        - pTET25(inducible_Cre): A10-A12, B7-B9
+    ZF:
+        - no-ZF: A1-A3, B1-B12, C4-C12, D1-H12
+        - pTET11(ZF43_TagBFP): A4-A12, C1-C3
