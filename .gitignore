@@ -1,3 +1,5 @@
+#virtual environment
+env/
 # rushd
 datadir.txt
 # Python byte-compiled files
